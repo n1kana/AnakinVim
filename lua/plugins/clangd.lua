@@ -12,7 +12,7 @@ return {
           "--query-driver=/usr/bin/*",
         },
         init_options = {
-          fallbackFlags = { "-xc", "-Wall", "-Wextra", "-Werror" },
+          fallbackFlags = { "-I.", "-Ilibft", "-xc", "-Wall", "-Wextra", "-Werror" },
         },
       },
     },
